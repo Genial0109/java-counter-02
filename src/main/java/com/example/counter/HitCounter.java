@@ -13,6 +13,6 @@ public class HitCounter {
     }
 
     public void reset() {
-        count = 0;
+        this.count = 0;
     }
 }
